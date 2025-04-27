@@ -1,0 +1,1 @@
+Chippy-Engine is currently being developed by myself, and no other people, but you can contribute at ANY TIME!
